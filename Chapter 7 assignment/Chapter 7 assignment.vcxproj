@@ -129,6 +129,9 @@
   <ItemGroup>
     <ClCompile Include="Chapter 7 assignment.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Chapter 7 assignment.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
